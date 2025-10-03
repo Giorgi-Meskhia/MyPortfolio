@@ -1,0 +1,5 @@
+{
+  "prettier.enableDebugLogs": true,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode" // Make sure this matches your formatter
+}
